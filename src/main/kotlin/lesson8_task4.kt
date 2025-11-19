@@ -10,10 +10,9 @@ fun main() {
     println("Введите ингредиент для замены:")
     val changeIngredient = readln()
 
-    if (changeIngredient in hamburger) {
+    val index = hamburger.indexOf(changeIngredient)
 
-        val index = hamburger.indexOf(changeIngredient)
-
+    if (index != -1) {
         println("Введите новый ингредиент:")
         val newIngredient = readln()
 
