@@ -7,7 +7,7 @@ fun main() {
         println("Ингредиент ${hamburger.indexOf(i) + 1}: $i")
     }
 
-    println("Введите ингредиент для замены:")
+    println("Введите ингредиент для замены: ")
     val changeIngredient = readln()
 
     val index = hamburger.indexOf(changeIngredient)
