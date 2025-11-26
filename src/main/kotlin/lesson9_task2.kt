@@ -14,6 +14,6 @@ fun main() {
         val newIngredient = readln()
         ingredients.add(newIngredient)
     }
-    println("Теперь в рецепте есть слудующие ингредиенты:\n$ingredients")
+    println("Теперь в рецепте есть следующие ингредиенты:\n$ingredients")
 }
 
