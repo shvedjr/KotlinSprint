@@ -11,26 +11,21 @@ fun main() {
             |Капуста: ${ingredients[2]}гр.
             |Помидоры: ${ingredients[3]}гр.
             |Майонез: ${ingredients[4]}гр.
-        """
+        """.trimMargin()
     )
     println("\nСколько порций вы хотите приготовить?")
     val portions = readln().toInt()
 
-    val totalLavash = ingredients[0] * portions
-    val totalChicken = ingredients[1] * portions
-    val totalCabbage = ingredients[2] * portions
-    val totalTomatoes = ingredients[3] * portions
-    val totalMayonnaise = ingredients[4] * portions
+    val totalIngredients = ingredients.map { it * portions }
 
     println(
         """
             |На $portions порций Вам понадобится:
-         |Лаваш - ${totalLavash}шт.
-         |Курица - ${totalChicken}гр.
-         |Капуста - ${totalCabbage}гр.
-         |Помидоры - ${totalTomatoes}гр.
-         |Майонез - ${totalMayonnaise}гр.
-         """.trimMargin()
+            |Лаваш - ${totalIngredients[0]}шт.
+            |Курица - ${totalIngredients[1]}гр.
+            |Капуста - ${totalIngredients[2]}гр.
+            |Помидоры - ${totalIngredients[3]}гр.
+            |Майонез - ${totalIngredients[4]}гр.
+        """.trimMargin()
     )
-
 }
